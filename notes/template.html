@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 1. Change the page title -->
+<title>Write-up template – Sonu Upendra Bhat</title>
+<meta name="claude:search" content="A template page for a security lab write-up in a personal portfolio, with sections for recon, attempts, what worked, why it worked, and defensive takeaways, plus styled terminal blocks with a copy button. Serif type and dark amethyst header, like a technical blog post.">
+<!-- 2. One-sentence summary for search engines and link previews -->
+<meta name="description" content="Template for a security write-up: target, recon, attempts, what worked, why it worked, and the defensive takeaway.">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap-wide">
+    <a class="site-name" href="../index.html">Sonu Upendra Bhat</a>
+    <nav aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../notes.html" aria-current="page">Notes</a>
+      <a href="../resume.pdf">Resume</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <!-- ===== Header: title, summary, quick facts ===== -->
+  <div class="article-head">
+    <div class="wrap">
+      <a class="back" href="../notes.html">All notes</a>
+      <h1>Write-up title goes here</h1>
+      <p class="summary">One or two sentences: what the target was and the key technique, without spoilers like flags or passwords.</p>
+      <dl class="facts">
+        <div><dt>Platform</dt><dd>TryHackMe / HTB / OverTheWire</dd></div>
+        <div><dt>Difficulty</dt><dd>Easy</dd></div>
+        <div><dt>Date</dt><dd>Dec 2026</dd></div>
+        <div><dt>Skills</dt><dd>Recon, web, privilege escalation</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <!-- ===== Body: keep these sections, replace the text ===== -->
+  <article class="article">
+    <div class="wrap">
+
+      <h2>Overview</h2>
+      <p>What the target is, what you were trying to achieve, and anything notable about it. Two or three sentences is enough.</p>
+
+      <h2>Recon</h2>
+      <p>How you found out what was running. Show the important commands and the output that mattered, not every line.</p>
+
+      <!-- A terminal block. Put each command in a .cmd line and output in .out lines. The copy button copies only the commands. -->
+      <div class="terminal">
+        <div class="bar"><span>bash</span><button class="copy-btn" type="button">Copy</button></div>
+<pre><code><span class="cmd">nmap -sC -sV -oN scan.txt TARGET_IP</span>
+<span class="out">PORT   STATE SERVICE VERSION</span>
+<span class="out">22/tcp open  ssh     OpenSSH 8.2p1</span>
+<span class="out">80/tcp open  http    Apache httpd 2.4.41</span></code></pre>
+      </div>
+
+      <h2>What I tried</h2>
+      <p>Include the dead ends. Reviewers learn more about how you think from what didn’t work and how you noticed.</p>
+      <ul>
+        <li>First idea, and why it failed</li>
+        <li>Second idea, and what it told you</li>
+      </ul>
+
+      <h2>What worked</h2>
+      <p>The path that succeeded, step by step. Explain each step in a sentence before showing the command.</p>
+
+      <h2>Why it worked</h2>
+      <p>The root cause in plain words: the misconfiguration, missing check, or weak design that made the attack possible. This is the most important section.</p>
+
+      <div class="callout defend">
+        <strong>Defensive takeaway</strong>
+        <p>How a defender would prevent this, and how they would detect it in logs if it happened anyway.</p>
+      </div>
+
+      <h2>What I learned</h2>
+      <p>One or two things you can now do that you couldn’t before, and what you’d do differently next time.</p>
+
+      <div class="callout">
+        <strong>Ground rules</strong>
+        <p>Only publish write-ups for retired HackTheBox machines, and never include flags or passwords. Delete this box in your real write-ups.</p>
+      </div>
+
+    </div>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap"><a href="../notes.html" style="color: inherit;">Back to all notes</a></div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

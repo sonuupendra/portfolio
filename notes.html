@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Notes – Sonu Upendra Bhat</title>
+<meta name="claude:search" content="A list of security lab write-ups with search and tag filters, part of a personal portfolio. Visitors browse and open notes on CTF challenges and practice labs. Dark amethyst header, light or dark body, serif type, like a personal blog index.">
+<meta name="description" content="Security write-ups by Sonu Upendra Bhat: labs, CTF challenges, and retired machines, with what worked, why, and how to defend against it.">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap-wide">
+    <a class="site-name" href="index.html">Sonu Upendra Bhat</a>
+    <nav aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="notes.html" aria-current="page">Notes</a>
+      <a href="resume.pdf">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Notes from the lab</h1>
+      <p>Write-ups from labs, CTF challenges, and retired machines: what I tried, what worked, why the attack succeeded, and how to defend against it.</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="note-tools">
+        <input class="search" id="note-search" type="search" placeholder="Search notes" aria-label="Search notes">
+        <div class="tag-filter" role="group" aria-label="Filter by tag"></div>
+      </div>
+
+      <!--
+        HOW TO ADD A WRITE-UP
+        1. Copy notes/template.html, rename it (for example notes/bandit-0-10.html), and fill it in.
+        2. Copy the example entry below, paste it INSIDE the <ul class="note-list"> list
+           (outside this comment), newest at the top, and change:
+             href       → the file name from step 1
+             datetime   → the date as YYYY-MM-DD, and the visible date next to it
+             title, summary, and tags
+             data-tags  → the same tags, lowercase, separated by spaces (use hyphens inside a tag,
+                          like "privilege-escalation"). The filter buttons are built from these.
+        The search box and filters appear automatically once the first entry is in.
+        Rules: retired HackTheBox machines only, and never publish flags.
+
+        Example entry to copy:
+
+        <li data-tags="linux overthewire">
+          <a class="note-link" href="notes/bandit-0-10.html">
+            <time datetime="2027-01-10">Jan 10, 2027</time>
+            <div>
+              <h2>OverTheWire Bandit, levels 0–10</h2>
+              <p>One-sentence summary of what you learned.</p>
+              <ul class="tags"><li>linux</li><li>overthewire</li></ul>
+            </div>
+          </a>
+        </li>
+      -->
+      <ul class="note-list">
+      </ul>
+      <p class="notes-empty">The first write-ups, starting with OverTheWire Bandit, will be posted here soon.</p>
+      <p class="no-results" hidden>No notes match that search. Try a different word or choose “All”.</p>
+    </div>
+  </section>
+</main>
+
+<section class="contact-band" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 id="contact-title">Let’s talk</h2>
+    <p>I’m looking for a security engineering co-op. Email is the best way to reach me.</p>
+    <ul>
+      <li><a href="mailto:bhat.son@northeastern.edu">bhat.son@northeastern.edu</a></li>
+      <li><a href="https://github.com/sonuupendra">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a></li>
+    </ul>
+  </div>
+</section>
+<footer class="site-foot">
+  <div class="wrap">Built by hand in HTML, CSS, and JavaScript. Hosted on Vercel.</div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sonu Upendra Bhat – Security Engineering</title>
+<meta name="claude:search" content="A personal portfolio for a cybersecurity graduate student and aspiring security engineer. Visitors read about security projects such as a phishing email detector and a port scanner, an experience timeline, and certifications. Dark amethyst and periwinkle design with an animated network background and a terminal-style typed intro, similar to a developer portfolio or personal homepage.">
+<meta name="description" content="Sonu Upendra Bhat, cybersecurity master’s student at Northeastern University. Three years testing safety-critical railway systems at Alstom; now building security tools, with a growing focus on securing AI systems.">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap-wide">
+    <a class="site-name" href="index.html">Sonu Upendra Bhat</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="notes.html">Notes</a>
+      <a href="resume.pdf">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ===== Hero ===== -->
+  <div class="hero">
+    <canvas aria-hidden="true"></canvas>
+    <div class="wrap-wide">
+      <p class="prompt" data-step aria-hidden="true"><span class="prompt-text" data-text="$ whoami">$ whoami</span><span class="caret"></span></p>
+      <p class="who" data-step>Sonu Upendra Bhat, AI and Security Engineering</p>
+      <h1 data-step>
+        <span class="line"><span>Catching</span></span>
+        <span class="line"><span>weaknesses before</span></span>
+        <span class="line"><span>attackers do.</span></span>
+      </h1>
+      <p class="lede" data-step>I’m a cybersecurity master’s student at Northeastern University. Before this, I spent three years at Alstom testing safety-critical railway systems, catching failures before they could hurt anyone.</p>
+      <p class="lede second" data-step>Now I build and test security tools, with a growing focus on securing AI systems.</p>
+      <div class="hero-actions" data-step>
+        <a class="btn btn-primary" href="#work">See my work</a>
+        <a class="btn btn-ghost" href="notes.html">Read my notes</a>
+        <p class="seeking">Looking for a security engineering co-op.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Selected work ===== -->
+  <section class="block" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 id="work-title">Selected work</h2>
+      <p class="section-note">Each project is written up the way I wrote verification reports: the problem, my approach, what it found, and where it falls short.</p>
+
+      <article class="record" data-reveal>
+        <div class="record-head">
+          <h3>PhishShield</h3>
+          <span class="status open">In progress</span>
+        </div>
+        <p class="context">Phishing email detector, individual project</p>
+        <dl>
+          <dt>Problem</dt>
+          <dd>Phishing emails are still one of the most common ways attackers get in, and many get past people because they look routine.</dd>
+          <dt>Method</dt>
+          <dd>A modular Python tool that analyzes email content for suspicious language, extracts the URLs inside, and assigns a risk-based classification.</dd>
+          <dt>Result</dt>
+          <dd class="result">Working core version on GitHub; the next stage is in development.</dd>
+          <dt>Limits</dt>
+          <dd class="limits">Content rules can miss well-written phishing. Sender authentication checks (SPF, DKIM, DMARC) and lookalike-domain detection are next.</dd>
+        </dl>
+        <p class="links"><a href="https://github.com/sonuupendra/Phishing_Mail_Detector">Source on GitHub</a></p>
+      </article>
+
+      <article class="record" data-reveal>
+        <div class="record-head">
+          <h3>Network port scanner</h3>
+          <span class="status done">Complete</span>
+        </div>
+        <p class="context">Network reconnaissance tool, individual project, Nov 2025</p>
+        <dl>
+          <dt>Problem</dt>
+          <dd>Knowing which ports and services a host exposes is the first step in both attacking and defending it.</dd>
+          <dt>Method</dt>
+          <dd>A documented Python scanner built on Nmap, run only against hosts I’m authorized to scan.</dd>
+          <dt>Result</dt>
+          <dd class="result">Reports open ports, service states, and host details, tested against scanme.nmap.org, Nmap’s authorized test host.</dd>
+          <dt>Limits</dt>
+          <dd class="limits">Relies on Nmap for the scanning itself.</dd>
+        </dl>
+      </article>
+
+      <article class="record" data-reveal>
+        <div class="record-head">
+          <h3>LLM confidence-consistency verifier</h3>
+          <span class="status done">Complete</span>
+        </div>
+        <p class="context">AI security research, Cyberspace and Forensics Lab (Cacti Lab), Northeastern</p>
+        <dl>
+          <dt>Problem</dt>
+          <dd>An AI model in a security-analysis pipeline could report high confidence while its own explanation sounded unsure, so its results couldn’t be taken at face value.</dd>
+          <dt>Method</dt>
+          <dd>A verifier in Python, SQLAlchemy, and PostgreSQL that compares each result’s stated confidence with the certainty in its explanation, plus a batch script to run it across the full database.</dd>
+          <dt>Result</dt>
+          <dd class="result">36,235 results checked; 4,559 (12.6%) flagged for human review.</dd>
+          <dt>Limits</dt>
+          <dd class="limits">It flags disagreement for a person to review; it doesn’t decide which signal is right. The code belongs to the lab, so it isn’t public.</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section class="block" id="experience" aria-labelledby="exp-title">
+    <div class="wrap">
+      <h2 id="exp-title">Experience</h2>
+      <p class="section-note">Testing systems where failure has real consequences.</p>
+      <div class="timeline">
+        <span class="trace" aria-hidden="true"></span>
+        <ol>
+        <li>
+          <span class="when">Apr – Aug 2026</span>
+          <h3>Research Collaborator (Volunteer)</h3>
+          <p class="org">Cacti Lab, Northeastern University</p>
+          <p>Built the confidence-consistency verifier above, and traced a cross-branch dependency issue to missing database models on an unmerged branch.</p>
+        </li>
+        <li>
+          <span class="when">Aug 2023 – Jul 2026</span>
+          <h3>Verification and Validation Engineer</h3>
+          <p class="org">Alstom, Bengaluru</p>
+          <p>Verified safety-critical railway control systems across two projects, including automatic door operation for a train control migration in Australia. Analyzed system logs to investigate anomalies, verified data across 200+ spreadsheets, and wrote Perl scripts to automate testing.</p>
+        </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Notes teaser ===== -->
+  <section class="block" aria-labelledby="notes-title">
+    <div class="wrap">
+      <h2 id="notes-title">Notes from the lab</h2>
+      <p class="section-note">Write-ups from hands-on practice: what I tried, what worked, and why the attack succeeded.</p>
+      <a class="teaser" href="notes.html">
+        <strong>Read the write-ups</strong>
+        <span>Labs, CTF challenges, and retired machines, with defensive takeaways for each.</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Credentials ===== -->
+  <section class="block" aria-labelledby="cred-title">
+    <div class="wrap">
+      <h2 id="cred-title">Education and credentials</h2>
+      <div class="creds">
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li>M.S. in Cybersecurity<span class="sub">Northeastern University, Boston. Expected Dec 2028</span></li>
+            <li>B.E. in Electronics and Telecommunication Engineering<span class="sub">Siddaganga Institute of Technology, 2023</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul>
+            <li>CompTIA Security+<span class="sub">In progress</span></li>
+            <li>Google IT Support Professional Certificate<span class="sub">Jul 2026</span></li>
+            <li>Google Cybersecurity Certificate<span class="sub">Nov 2025</span></li>
+          </ul>
+        </div>
+        <div class="pubs">
+          <h3>Publications</h3>
+          <ul>
+            <li><a href="https://doi.org/10.1109/ICSSES58299.2023.10200180">Automatic Early Detection of Dysarthria using Deep Neural Network</a><span class="sub">IEEE ICSSES 2023, co-author</span></li>
+            <li><a href="https://doi.org/10.1109/ICSSES62373.2024.10561450">Design and Analysis of High-Gain Linear to Circular Polarization Conversion Metasurface-Based Patch Antenna</a><span class="sub">IEEE ICSSES 2024, co-author</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Contact ===== -->
+<section class="contact-band" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 id="contact-title">Let’s talk</h2>
+    <p>I’m looking for a security engineering co-op. Email is the best way to reach me.</p>
+    <ul>
+      <li><a href="mailto:bhat.son@northeastern.edu">bhat.son@northeastern.edu</a></li>
+      <li><a href="https://github.com/sonuupendra">GitHub</a></li>
+      <!-- Replace YOUR-LINKEDIN with your LinkedIn profile name -->
+      <li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a></li>
+      <li><a href="resume.pdf">Resume (PDF)</a></li>
+    </ul>
+  </div>
+</section>
+<footer class="site-foot">
+  <div class="wrap">Built by hand in HTML, CSS, and JavaScript. Hosted on Vercel.</div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
